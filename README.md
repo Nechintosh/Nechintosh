@@ -1,53 +1,17 @@
 <p align="center">
-  <a href="https://nechintosh.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="Matteo Jiahao Chen — Coding Agents and AI Systems at Tsinghua University" src="./assets/banner-light.svg" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:matteonech23@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-status-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-status-light.svg" />
-      <img alt="Looking for AI research or engineering roles — Open to relocate" src="./assets/pill-status-light.svg" height="30" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://nechintosh.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-website-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-website-light.svg" />
-      <img alt="Website: nechintosh.github.io" src="./assets/pill-website-light.svg" height="30" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/matteo-chen">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg" />
-      <img alt="LinkedIn" src="./assets/pill-linkedin-light.svg" height="30" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="mailto:matteonech23@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg" />
-      <img alt="Email" src="./assets/pill-email-light.svg" height="30" />
-    </picture>
-  </a>
-  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-wechat-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-wechat-light.svg" />
-    <img alt="WeChat: nechintosh" src="./assets/pill-wechat-light.svg" height="30" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Matteo Jiahao Chen — Coding Agents and AI Systems at Tsinghua University" src="./assets/banner-light.svg" width="100%" />
   </picture>
+</p>
+
+<p align="center">
+  <a href="mailto:matteonech23@gmail.com"><img alt="Looking for AI research or engineering roles — Open to relocate" src="./assets/pill-status.svg" height="32" /></a>
+</p>
+
+<p align="center">
+  <a href="https://nechintosh.github.io/"><img alt="Website: nechintosh.github.io" src="./assets/pill-website.svg" height="32" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/matteo-chen"><img alt="LinkedIn" src="./assets/pill-linkedin.svg" height="32" /></a>&nbsp;&nbsp;<a href="mailto:matteonech23@gmail.com"><img alt="Email" src="./assets/pill-email.svg" height="32" /></a>&nbsp;&nbsp;<a href="https://nechintosh.github.io/"><img alt="WeChat: nechintosh" src="./assets/pill-wechat.svg" height="32" /></a>
 </p>
 
 ---

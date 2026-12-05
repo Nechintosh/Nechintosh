@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 30" width="198" height="30" role="img" aria-label="nechintosh.github.io">
-  <rect x="0.75" y="0.75" width="196.5" height="28.5" rx="14.25" fill="#ededee" stroke="#ededee" stroke-width="1.2"/>
-  <g transform="translate(12, 7)" fill="none" stroke="#111112" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="8" cy="8" r="5.6"/><path d="M2.6 8h10.8M8 2.4c1.7 1.6 2.6 3.5 2.6 5.6S9.7 12 8 13.6C6.3 12 5.4 10.1 5.4 8S6.3 4 8 2.4Z"/>
-  </g>
-  <text x="34" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111112">nechintosh.github.io</text>
-</svg>
