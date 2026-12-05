@@ -14,6 +14,8 @@
   <a href="https://www.linkedin.com/in/matteo-chen">LinkedIn</a>
   &nbsp;&middot;&nbsp;
   <a href="mailto:matteonech23@gmail.com">matteonech23@gmail.com</a>
+  &nbsp;&middot;&nbsp;
+  WeChat: <code>nechintosh</code>
 </p>
 
 ---
