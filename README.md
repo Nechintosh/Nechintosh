@@ -22,4 +22,4 @@
 
 Coding agents are becoming more and more powerful. I want to work on expanding their capabilities to fields that are not using them yet, and build tools and infrastructure to make them fast and verifiable.
 
-M.Sc. CS at **Tsinghua University** (AIR · prev. KEG × Zhipu), B.Eng. at **Politecnico di Torino**. Currently looking for AI research or engineering roles (open to relocate). Full publications, projects, and CV at **[nechintosh.github.io](https://nechintosh.github.io/)**.
+M.Sc. CS at **Tsinghua University** (AIR · prev. KEG × Zhipu), B.Eng. at **Politecnico di Torino**. **Currently looking for AI research or engineering roles — open to relocate.** Full publications, projects, and CV at **[nechintosh.github.io](https://nechintosh.github.io/)**.
